@@ -15,7 +15,7 @@ public class Q2053_HashTable {
      */
     public String kthDistinct(String[] arr, int k) {
         Map<String, Integer> map = new HashMap<>();
-        // Count the frqeuency of each string
+        // Count the frequency of each string
         for (String ele : arr) {
             map.put(ele, map.getOrDefault(ele, 0) + 1);
         }
